@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "20-20-20 Vision Shield",
+  "version": "1.0",
+  "description": "Professional health-focused Chrome Extension implementing the 20-20-20 Eye Care Rule.",
+  "permissions": [
+    "alarms",
+    "notifications",
+    "storage",
+    "idle",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Vision Shield"
+  }
+}
